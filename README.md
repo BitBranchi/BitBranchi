@@ -11,7 +11,4 @@ I love creating projects, especially strange one. I'm currently working on binar
 
 ---
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/BitBranchi/BitBranchi/snake-output/snake.svg" alt="Snake animation" />
-
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
